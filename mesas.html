@@ -1,0 +1,7 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>QR das mesas</title></head><body>
+<h1>QR code das mesas</h1><p>Abra esta página já no endereço final, depois imprima.</p><div id="q" style="display:flex;flex-wrap:wrap;gap:24px"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+for(let n=1;n<=10;n++){const d=document.createElement("div");d.innerHTML="<h2>Mesa "+n+"</h2><div></div>";q.append(d);
+new QRCode(d.lastChild,{text:new URL("index.html?mesa="+n,location.href).href,width:180,height:180});}
+</script></body></html>
